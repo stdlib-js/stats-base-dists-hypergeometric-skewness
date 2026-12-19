@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`e7b369c`](https://github.com/stdlib-js/stdlib/commit/e7b369c8f86b81df2752570531ebf1beb629faf7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/hypergeometric/skewness` [(#17683)](https://github.com/stdlib-js/stdlib/pull/17683) _(by Archit Mishra)_
 -   [`8c544a1`](https://github.com/stdlib-js/stdlib/commit/8c544a1fe0c7548e20d9eaf82593775be07aac9e) - **test:** migrate `stats/base/dists/hypergeometric/skewness` to ULP-based assertions [(#15046)](https://github.com/stdlib-js/stdlib/pull/15046) _(by Athan Reines)_
 -   [`77a562a`](https://github.com/stdlib-js/stdlib/commit/77a562af730f04df4f25308c21fca66cb994b65a) - **bench:** refactor to use string interpolation in `stats/base/dists/hypergeometric` [(#10390)](https://github.com/stdlib-js/stdlib/pull/10390) _(by Vishal Gaikwad)_
 
@@ -25,8 +26,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Archit Mishra
 -   Athan Reines
 -   Vishal Gaikwad
 
